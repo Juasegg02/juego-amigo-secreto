@@ -27,5 +27,5 @@ El objetivo es facilitar la organización de sorteos en reuniones familiares, de
 Para ejecutar este proyecto, no necesitas ninguna configuración especial. Simplemente clona este repositorio y abre el archivo `index.html` en tu navegador web.
 
 ```bash
-git clone [https://github.com/tu-usuario/nombre-del-repo.git](https://github.com/tu-usuario/nombre-del-repo.git)
-cd nombre-del-repo
+git clone https://github.com/Juasegg02/juego-amigo-secreto.git
+cd juego-amigo-secreto
